@@ -1,0 +1,19 @@
+{
+  "id": "ACT-015",
+  "checked": "2026-12-29",
+  "upstream": [
+    {
+      "source": "personal report or exercise",
+      "activity": "ACT-015",
+      "date_checked": "2026-12-29",
+      "original_commit": null,
+      "evidence": "개인 자율프로젝트 결과보고서의 개발 순서와 제작 시간 기재"
+    }
+  ],
+  "files": {
+    "DESKTOP.md": "7f29b92e4950316d4926672f98f7b7caff043782c5cbb2402335f6b6ba3162a3",
+    "PROJECT_HISTORY.md": "a9a1d46d8a2f142495a88fb3ec7f49469052db2292354dd60f775db1047eeb82",
+    "README.md": "4567b5b83ba966829cf176088228ccc0bdae6855c4a4df164db02a46ef1f7e49",
+    "SOURCES.json": "6709c20fc66412e208504eb3269db720d6f7b1b842d20f8759c505badfb372b8"
+  }
+}
